@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; img-src 'self'; manifest-src 'self'; connect-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101520">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="自由时刻 D">
+<meta name="format-detection" content="telephone=no">
+<title>自由时刻 D</title>
+<link rel="manifest" href="/d/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/d/icon-192.png">
+<link rel="icon" href="/d/icon-192.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;padding:calc(28px + env(safe-area-inset-top)) 24px calc(28px + env(safe-area-inset-bottom));display:grid;grid-template-rows:auto 1fr auto;justify-items:center;text-align:center;background:#101520;color:#f9f4e9;font:16px/1.7 system-ui,"PingFang SC",sans-serif}
+header,footer{font-size:14px;letter-spacing:.12em;color:#a5b5c8}
+main{align-self:center;padding:36px 0;max-width:24em}
+svg{display:block;width:clamp(100px,18vh,152px);height:auto;margin:0 auto 24px}
+h1{margin:0 0 14px;font-size:clamp(26px,7vw,34px);line-height:1.4;letter-spacing:.04em;font-weight:600}
+p{margin:0;color:#c9d3df;text-wrap:balance}
+header{color:#f5c891}
+.installed{display:none}
+@media (display-mode:standalone),(display-mode:fullscreen){
+.browser{display:none}
+.installed{display:block}
+header{color:#98dfc8}
+}
+</style>
+</head>
+<body>
+<header><span class="browser">浏览器模式</span><span class="installed">主屏独立模式</span></header>
+<main>
+<svg aria-hidden="true" viewBox="0 0 160 160">
+<defs><clipPath id="sky"><path d="M28 12H78A68 68 0 0 1 78 148H28Z"/></clipPath></defs>
+<g clip-path="url(#sky)">
+<path fill="#1e3048" d="M0 0h160v160H0z"/>
+<circle fill="#f5c891" cx="102" cy="63" r="15"/>
+<path fill="#798fab" d="M12 102 58 59 87 96 104 82 160 136V160H0Z"/>
+<path fill="#b3ccce" d="M0 129 77 94 100 109 132 94 160 118V160H0Z"/>
+<path fill="#375568" d="M0 108Q42 103 84 127T160 136V160H0Z"/>
+<path stroke="#fff0cd" stroke-width="2" stroke-linecap="round" d="M60 32v10m-5-5h10M125 79v4m-2-2h4"/>
+</g>
+<path d="M28 12H78A68 68 0 0 1 78 148H28Z" fill="none" stroke="#e5b883" stroke-width="2.5"/>
+</svg>
+<h1>自由时刻 D</h1>
+<p class="browser">在 Safari 里轻点「分享」→「添加到主屏幕」，再从新图标打开。</p>
+<p class="installed">保持联网，截一次屏。<br>观察是否跳转到支付宝。</p>
+</main>
+<footer>极简对照 · 纯静态页</footer>
+</body>
+</html>
